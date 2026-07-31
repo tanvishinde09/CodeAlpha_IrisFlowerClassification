@@ -82,5 +82,19 @@ Performance was evaluated using:
 * Model Evaluation
 * Confusion Matrix Interpretation
 
+## Output Screenshots
+
+ Dataset
+![Dataset](screenshots/dataset.png)
+
+ Scatter Plot
+![Scatter Plot](screenshots/scatter_plot.png)
+
+ Accuracy
+![Accuracy](screenshots/accuracy.png)
+
+ Confusion Matrix
+![Confusion Matrix](screenshots/confusion_matrix.png)
+
 ##  Acknowledgement
 This project was completed as part of the **CodeAlpha Data Science Internship Program**.
